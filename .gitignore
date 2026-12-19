@@ -1,0 +1,12 @@
+# harleyw53 local ignores (9a6c85)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
+.mypy_cache/
